@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>👋 Mikaelly</h1>
+  <h1>🧚🏽‍♀️ Mikaelly</h1>
 
   <p>
     <a href="https://www.linkedin.com/in/mikaelly-almeida-446b831a5/" target="_blank">
@@ -35,11 +35,3 @@
 ![VS Code](https://img.shields.io/badge/VS%20Code-0EA5E9?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-7C3AED?style=for-the-badge&logo=postgresql&logoColor=white)
 
----
-
-### 📊 Estatísticas
-
-<div align="center">
-  <img height="165em" src="[https://github-readme-stats.vercel.app/api?username=SEU-USUARIO-GITHUB&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br&title_color=a78bfa&icon_color=60a5fa&bg_color=0d1117&border_color=6d28d9](https://github-readme-stats.vercel.app/api?username=SEU-USUARIO-GITHUB&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br&title_color=a78bfa&icon_color=60a5fa&bg_color=0d1117&border_color=6d28d9)" alt="Estatísticas do GitHub" />
-  <img height="165em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO-GITHUB&layout=compact&langs_count=6&theme=tokyonight&locale=pt-br&title_color=a78bfa&icon_color=60a5fa&bg_color=0d1117&border_color=6d28d9](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO-GITHUB&layout=compact&langs_count=6&theme=tokyonight&locale=pt-br&title_color=a78bfa&icon_color=60a5fa&bg_color=0d1117&border_color=6d28d9)" alt="Linguagens mais usadas" />
-</div>
