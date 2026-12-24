@@ -29,7 +29,7 @@
 **Infraestrutura, Ferramentas**
 
 ![Docker](https://img.shields.io/badge/Docker-2563EB?style=for-the-badge&logo=docker&logoColor=white)
-![Scrum](https://img.shields.io/badge/Kubernetes-6D28D9?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Scrum](https://img.shields.io/badge/Scrum-6D28D9?style=for-the-badge&logo=Scrum&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-5B21B6?style=for-the-badge&logo=linux&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-1D4ED8?style=for-the-badge&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-0EA5E9?style=for-the-badge&logo=visualstudiocode&logoColor=white)
