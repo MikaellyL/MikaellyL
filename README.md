@@ -13,19 +13,8 @@
 
 ### 👩 Sobre mim
 
-- 📍 Juazeiro do Norte / Cariri — CE • 📞 `(88) 98143-8468`
-- 🎓 Bacharelado em **Ciência da Computação** — **UFCA** (2022 – Atual)
+- 🎓 Graduanda em **Ciência da Computação** — **UFCA** 
 - 🖧 Técnica em **Redes de Computadores** — **EEEP Maria Violeta Arraes de Alencar Gervaiseau** (2019 – 2021)
-- 🚀 Foco em **desenvolvimento de software**, **sistemas distribuídos** (microsserviços, Docker, Kubernetes, SAGA, Circuit Breaker) e base em **infraestrutura de redes**
-- 🌐 Idiomas: **Português** (Nativo) • **Espanhol** (Fluente) • **Inglês** (Intermediário)
-
-### 💼 Experiência & Trajetória
-
-- **Programa de Aprendizagem Prática (PAP) — UFCA** *(Jun/2026 – Atual)*: infraestrutura e redes de computadores, rotinas de datacenter e sistemas de helpdesk.
-- **Calang.io (Empresa Júnior)** *(2023 – 2024)*: atuação diretiva e interface de escopo entre clientes e equipa de desenvolvimento.
-- **Colégio Santa Teresa de Jesus** *(Ago–Dez/2021)*: estágio em suporte técnico e redes locais.
-
----
 
 ### 🛠️ Habilidades & Ferramentas
 
@@ -35,13 +24,12 @@
 ![Python](https://img.shields.io/badge/Python-2563EB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-6D28D9?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-1D4ED8?style=for-the-badge&logo=javascript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-7C3AED?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-0EA5E9?style=for-the-badge&logo=css3&logoColor=white)
 
-**Infraestrutura, Ferramentas & Sistemas Distribuídos**
+**Infraestrutura, Ferramentas**
 
 ![Docker](https://img.shields.io/badge/Docker-2563EB?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-6D28D9?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Scrum](https://img.shields.io/badge/Kubernetes-6D28D9?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-5B21B6?style=for-the-badge&logo=linux&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-1D4ED8?style=for-the-badge&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-0EA5E9?style=for-the-badge&logo=visualstudiocode&logoColor=white)
