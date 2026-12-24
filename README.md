@@ -1,16 +1,15 @@
-## Hi there 👋
+<div align="center">
+  <h1>👋 Karla Mikaelly</h1>
 
-<!--
-**MikaellyL/MikaellyL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <p>
+    <a href="https://www.linkedin.com/in/SEU-USUARIO-LINKEDIN" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:mikaellyalmeida3101@gmail.com">
+      <img src="https://img.shields.io/badge/Email-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+  </p>
+</div>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```text
+Desenvolvedora em Formação | Infraestrutura & Redes | Sistemas Distribuídos
